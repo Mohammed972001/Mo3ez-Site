@@ -13,9 +13,9 @@
  *  Keep the local display format exactly as the business publishes it. */
 const phones = [
   {
-    display: "0575894076",
-    intl: "+966575894076",
-    whatsapp: "966575894076",
+    display: "0538965654",
+    intl: "+966538965654",
+    whatsapp: "966538965654",
     label: "الخط الرئيسي",
   },
 ] as const;
